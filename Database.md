@@ -1,1 +1,1 @@
-to add: entity diagram
+![Database](https://github.com/31ank/ToDoList/blob/main/Wiki/database.png)
